@@ -192,6 +192,20 @@
         }
         .stat-label { font-size: 0.85rem; color: var(--text-muted); margin-top: 0.2rem; }
 
+        /* ── Product Video ────────────────────────── */
+        .hero-video {
+            margin: 3.5rem auto 0; width: 100%;
+            border-radius: 16px; overflow: hidden;
+            background: var(--dark-bg);
+            border: 1px solid var(--border-bright);
+            box-shadow: 0 20px 60px rgba(0, 95, 163, 0.18);
+        }
+        .hero-video video {
+            display: block; width: 100%; height: auto;
+            aspect-ratio: 16 / 9; object-fit: cover;
+            background: var(--dark-bg);
+        }
+
         /* ── Product Sections ─────────────────────── */
         .product-section {
             padding: 5rem 0;
@@ -481,6 +495,7 @@
         @media (max-width: 640px) {
             .hero { padding: 8rem 0 3rem; }
             .hero-stats { gap: 2rem; }
+            .hero-video { margin-top: 2.5rem; border-radius: 12px; }
             .nav-links a:not(.btn) { display: none; }
             .hamburger-btn { display: flex; }
             .pricing-wrap { padding: 2rem 1rem; }
@@ -533,6 +548,12 @@
             <div class="hero-buttons">
                 <a href="#contact" class="btn btn-primary">Talk to Sales &rarr;</a>
                 <a href="#batch-api" class="btn btn-outline">View Products</a>
+            </div>
+            <div class="hero-video">
+                <video controls preload="metadata" playsinline poster="/media/spraay-ad-poster.jpg" aria-label="Spraay product video">
+                    <source src="/media/spraay-ad-30s-web.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
             </div>
             <div class="hero-stats">
                 <div class="stat">
